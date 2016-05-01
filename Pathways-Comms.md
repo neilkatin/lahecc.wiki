@@ -78,12 +78,16 @@ If you cannot communicate by radio you can text Neil Katin at 650-762-6345.
 
 ## Assignments
 
-| (Someone) Shadow | Carol Starbuck | K6PIG |
-| Net Control      | Neil Katin | AI6FI |
-| Point 2          | | | |
-| Point 5          | | | Water, Sheriff |
-| Point 7          | | | Sheriff | 
-| Point 10         | | | Water |
-| Point 11         | | | Water |
-| Point 12         | | | Water |
+<table>
+<tr> <th>(Someone) Shadow</th><th>Carol Starbuck</th><th>K6PIG</th><th>&nbsp</th> </tr>
+<tr> <th>Net Control</th><th>Neil Katin</th><th>AI6FI</th><th>&nbsp</th> </tr>
+<tr> <th>Sag 1</th><th>Kjell ??</th><th>&nbsp</th><th>&nbsp</th> </tr>
+<tr> <th>Sag 2</th><th>&nbsp</th><th>&nbsp</th><th>&nbsp</th> </tr>
+<tr> <th>Point 2</th><th>&nbsp</th><th>&nbsp</th><th>&nbsp</th> </tr>
+<tr> <th>Point 5</th><th>&nbsp</th><th>&nbsp</th><th>Water, Sheriff</th> </tr>
+<tr> <th>Point 7</th><th>&nbsp</th><th>&nbsp</th><th>Sheriff</th> </tr>
+<tr> <th>Point 10</th><th>&nbsp</th><th>&nbsp</th><th>Water</th> </tr>
+<tr> <th>Point 11</th><th>&nbsp</th><th>&nbsp</th><th>Water</th> </tr>
+<tr> <th>Point 12</th><th>&nbsp</th><th>&nbsp</th><th>Water</th> </tr>
+</table>
 

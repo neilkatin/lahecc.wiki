@@ -79,15 +79,16 @@ If you cannot communicate by radio you can text Neil Katin at 650-762-6345.
 ## Assignments
 
 <table>
-<tr> <th>(Someone) Shadow</th><th>Carol Starbuck</th><th>K6PIG</th><th>&nbsp</th> </tr>
-<tr> <th>Net Control</th><th>Neil Katin</th><th>AI6FI</th><th>&nbsp</th> </tr>
-<tr> <th>Sag 1</th><th>Kjell ??</th><th>&nbsp</th><th>&nbsp</th> </tr>
-<tr> <th>Sag 2</th><th>&nbsp</th><th>&nbsp</th><th>&nbsp</th> </tr>
-<tr> <th>Point 2</th><th>&nbsp</th><th>&nbsp</th><th>&nbsp</th> </tr>
-<tr> <th>Point 5</th><th>&nbsp</th><th>&nbsp</th><th>Water, Sheriff</th> </tr>
-<tr> <th>Point 7</th><th>&nbsp</th><th>&nbsp</th><th>Sheriff</th> </tr>
-<tr> <th>Point 10</th><th>&nbsp</th><th>&nbsp</th><th>Water</th> </tr>
-<tr> <th>Point 11</th><th>&nbsp</th><th>&nbsp</th><th>Water</th> </tr>
-<tr> <th>Point 12</th><th>&nbsp</th><th>&nbsp</th><th>Water</th> </tr>
+<tr> <th>Role</td><td>Name</td><td>Call</td><td>Extras at station</td> </tr>
+<tr> <td>(Someone) Shadow</td><td>Carol Starbuck</td><td>K6PIG</td><td>&nbsp</td> </tr>
+<tr> <td>Net Control</td><td>Neil Katin</td><td>AI6FI</td><td>&nbsp</td> </tr>
+<tr> <td>Sag 1</td><td>Kjell ??</td><td>&nbsp</td><td>&nbsp</td> </tr>
+<tr> <td>Sag 2</td><td> </td><td> </td><td> </td> </tr>
+<tr> <td>Point 2</td><td> </td><td> </td><td> </td> </tr>
+<tr> <td>Point 5</td><td> </td><td> </td><td>Water, Sheriff</td> </tr>
+<tr> <td>Point 7</td><td> </td><td> </td><td>Sheriff</td> </tr>
+<tr> <td>Point 10</td><td> </td><td> </td><td>Water</td> </tr>
+<tr> <td>Point 11</td><td> </td><td> </td><td>Water</td> </tr>
+<tr> <td>Point 12</td><td> </td><td> </td><td>Water</td> </tr>
 </table>
 

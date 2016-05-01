@@ -66,9 +66,12 @@ Please check the map and be prepared to answer them.
 
 ## Frequences
 
-| Primary Repeater | W6LAH | 146.745 [-] 110.9 Hz |
-| Backup Repeater | K6AIR | 145.940 [-] 123.0 |
-| Simplex | - | 147.435 |
+<table>
+<tr> <th>Role</th>             <th>Call</th>  <th>Freq [offset] CTCSS</th> </tr>
+<tr> <td>Primary Repeater</td> <td>W6LAH</td> <td>146.745 [-] 110.9 Hz</td> </tr>
+<tr> <td>Backup Repeater</td>  <td>K6AIR</td> <td>145.940 [-] 123.0</td> </tr>
+<tr> <td>Simplex</td>          <td>-</td>     <td>147.435</td> </tr>
+</table>
 
 We'll be using W6LAH as our primary repeater.
 In case of communications issues or a stuck transmitter our secondary frequency will be K6AIR.

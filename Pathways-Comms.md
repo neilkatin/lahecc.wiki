@@ -66,12 +66,11 @@ Please check the map and be prepared to answer them.
 
 ## Frequences
 
-<table>
-<tr> <th>Role</th>             <th>Call</th>  <th>Freq [offset] CTCSS</th> </tr>
-<tr> <td>Primary Repeater</td> <td>W6LAH</td> <td>146.745 [-] 110.9 Hz</td> </tr>
-<tr> <td>Backup Repeater</td>  <td>K6AIR</td> <td>145.940 [-] 123.0</td> </tr>
-<tr> <td>Simplex</td>          <td>-</td>     <td>147.435</td> </tr>
-</table>
+| Role             | Call  | Freq [offset] CTCSS |
+| ---------------- | ----  | ------------------- |
+| Primary Repeater | W6LAH | 146.745 [-] 110.9 Hz |
+| Backup Repeater  | K6AIR | 145.940 [-] 123.0 |
+| Simplex          | -     | 147.435 |
 
 We'll be using W6LAH as our primary repeater.
 In case of communications issues or a stuck transmitter our secondary frequency will be K6AIR.
@@ -81,17 +80,16 @@ If you cannot communicate by radio you can text Neil Katin at 650-762-6345.
 
 ## Assignments
 
-<table>
-<tr> <th>Role</td><td>Name</td><td>Call</td><td>Extras at station</td> </tr>
-<tr> <td>(Someone) Shadow</td><td>Carol Starbuck</td><td>K6PIG</td><td>&nbsp</td> </tr>
-<tr> <td>Net Control</td><td>Neil Katin</td><td>AI6FI</td><td>&nbsp</td> </tr>
-<tr> <td>Sag 1</td><td>Kjell ??</td><td>&nbsp</td><td>&nbsp</td> </tr>
-<tr> <td>Sag 2</td><td> </td><td> </td><td> </td> </tr>
-<tr> <td>Point 2</td><td> </td><td> </td><td> </td> </tr>
-<tr> <td>Point 5</td><td> </td><td> </td><td>Water, Sheriff</td> </tr>
-<tr> <td>Point 7</td><td> </td><td> </td><td>Sheriff</td> </tr>
-<tr> <td>Point 10</td><td> </td><td> </td><td>Water</td> </tr>
-<tr> <td>Point 11</td><td> </td><td> </td><td>Water</td> </tr>
-<tr> <td>Point 12</td><td> </td><td> </td><td>Water</td> </tr>
-</table>
+| Role | Name | Call | Extras at station |
+| ---- | ---- | ---- | ----------------- |
+| (Someone) Shadow | Carol Starbuck | K6PIG  | |
+| Net Control | Neil Katin          | AI6FI  | |
+| Sweep 1 | Kjell Karlsson          | KD6BPP | |
+| Sweep 2 | TBD                     |        | |
+| Point 2 | Ray Egan                | W6FQY  | |
+| Point 5 | Ed Jones                | W7WPO  | Water, Sheriff |
+| Point 7 | Bert Raphael            | KK6CNB | Sheriff |
+| Point 10 | Bill Lattin            | KK6PCA | Water |
+| Point 11 | Andy Kirk              | WB6CLS | Water, need J-Pole |
+| Point 12 | Ray Egan               | W6FQY  | Water |
 

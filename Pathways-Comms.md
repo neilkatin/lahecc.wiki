@@ -9,9 +9,9 @@ Thanks for signing up for the pathways run!  This document will go over the proc
 Please bring these items with you:
 
 * CERT or Communications safety vest.
-* Your DSW/ID card.
+* Your DSW and /ID cards.
 * Your radio, pre-programmed for the race frequencies (see below)
-* Spare batteries
+* Charged and Spare batteries
 * A headset or remote mic if you have one.
 * A chair (optional, but useful)
 * Water

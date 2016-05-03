@@ -12,7 +12,7 @@ Please bring these items with you:
 * Your DSW/ID card.
 * Your radio, pre-programmed for the race frequencies (see below)
 * Spare batteries
-* A headset if you have one.
+* A headset or remote mic if you have one.
 * A chair (optional, but useful)
 * Water
 * A Cell phone for backup communications
@@ -94,8 +94,8 @@ If you cannot communicate by radio you can text Neil Katin at 650-762-6345.
 | ----          | ----           | ----   | --------                    | ----------------- |
 | Sarah Shadow  | Carol Starbuck | K6PIG  | Near race start             | |
 | Net Control   | Neil Katin     | AI6FI  | Near CERT trailer           | |
-| Sweep 1       | Kjell Karlsson | KD6BPP | Following Trailing Runners  | |
-| Sweep 2       | TBD            |        | Following Trailing Runners  | |
+| Sweep 1       | Kjell Karlsson | KD6BPP | Following trailing runners  | |
+| Sweep 2       | Elise Scher    | KI6PUO | Following trailing runners  | |
 | Point 2       | Ray Egan       | W6FQY  | Page Mill at Central Dr     | |
 | Point 5       | Ed Jones       | W7WPO  | Moody Rd at Moody Ct        | Water, Sheriff |
 | Point 7       | Bert Raphael   | KK6CNB | Moody Rd at Chaparral Way   | Sheriff |

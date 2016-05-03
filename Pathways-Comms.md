@@ -4,6 +4,10 @@
 
 Thanks for signing up for the pathways run!  This document will go over the procedures we're using for this event.
 
+## Map of the course
+
+[Map of pathways course with Reference Points](Pathways2016Map10k.pdf)
+
 ## Things to bring with you
 
 Please bring these items with you:

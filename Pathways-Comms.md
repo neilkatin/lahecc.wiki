@@ -20,22 +20,29 @@ Please bring these items with you:
 * Two copies [ICS 309 Communications Log ](http://www.scc-ares-races.org/MACinfo/ICSfiles/go-kit/ICS_309-SCCo-ARES-RACES_Comm_Log.pdf) (optional for training)
 * Clipboard
 * Pen/Pencils
+* Anything else from your go-kit that seems useful
 
 
 ## Sign in, Briefing, Logistics
 
-We'll be singing in at 0730 near Westwind Barn.
+We'll be signing in at 0730 near Westwind Barn.
 Be forewarned: parking may be exciting.
 Some people will be meeting at the Fire Station beforehand to carpool.
 
 There will be coffee and snacks for folks who get there early.
 
+The only bathrooms are near Westwind barn.  Plan accordingly.
+
 Please sign in on the 211 form so we can keep track of folks.
 
-The briefing will be at 0740; we'll be announcing any last minute changes or re-assignments.
+The briefing will be at 0745; we'll be announcing any last minute changes or re-assignments.
 
-Folks will be be leaving for their assignments at around 0750;
-the race starts at 0830 for the 5 and 10k runs, and 0930 for the walk.
+Folks will be be leaving for their assignments at around 0800;
+the race starts at 0900 for the 5k and 10k runs, and 1030 for the walk.
+The race is expected be over by 1130.
+
+We'll be doing a debriefing back at the CERT trailer after the race.
+Please sign out before leaving, either verbally over the radio or in person on the 211 form.
 
 
 ## What to expect
@@ -50,19 +57,22 @@ Please check in again when you arrive at your assigned location.
 
 There will be periodic health and welfare checks (every 15-30 minutes).
 If you haven't heard anything in a while: check your radio to see if you are off-channel,
-or worse: stuck in transmit mode (FT-60 users: did you bring your rubber band?)
+or worse: stuck in transmit mode (FT-60 users: did you bring your rubber band?).
 
 For training purposes: its a good idea to try and keep a communications log on a 214 or 311 form.
 Bring a clipboard to make writing easier.
 
-There will be a pair of folks will be behind the runners.
+There will be a pair of folks doing a sweep behind the runners.
 When they pass please relay that info to Net Control.
 After the race passes you can check out with Net Control, either checking out and going home or returning to the race start.
 
 There will be a debriefing at the end for those who return to the start.
 
-Some runners will want to know far they have to go and where the next water stop is.
+Some runners will want to know far they are and where the next water stop is.
 Please check the map and be prepared to answer them.
+
+In case of emergencies: call 911.  There will be paramedics near the race, but they are only dispatched via 911.
+After you are done with 911 please notify Net Control.
 
 ## Frequences
 
@@ -80,16 +90,16 @@ If you cannot communicate by radio you can text Neil Katin at 650-762-6345.
 
 ## Assignments
 
-| Role | Name | Call | Extras at station |
-| ---- | ---- | ---- | ----------------- |
-| (Someone) Shadow | Carol Starbuck | K6PIG  | |
-| Net Control | Neil Katin          | AI6FI  | |
-| Sweep 1 | Kjell Karlsson          | KD6BPP | |
-| Sweep 2 | TBD                     |        | |
-| Point 2 | Ray Egan                | W6FQY  | |
-| Point 5 | Ed Jones                | W7WPO  | Water, Sheriff |
-| Point 7 | Bert Raphael            | KK6CNB | Sheriff |
-| Point 10 | Bill Lattin            | KK6PCA | Water |
-| Point 11 | Andy Kirk              | WB6CLS | Water, need J-Pole |
-| Point 12 | Ray Egan               | W6FQY  | Water |
+| Tactical Call | Name           | Call   | Location                    | Extras at station |
+| ----          | ----           | ----   | --------                    | ----------------- |
+| Sarah Shadow  | Carol Starbuck | K6PIG  | Near race start             | |
+| Net Control   | Neil Katin     | AI6FI  | Near CERT trailer           | |
+| Sweep 1       | Kjell Karlsson | KD6BPP | Following Trailing Runners  | |
+| Sweep 2       | TBD            |        | Following Trailing Runners  | |
+| Point 2       | Ray Egan       | W6FQY  | Page Mill at Central Dr     | |
+| Point 5       | Ed Jones       | W7WPO  | Moody Rd at Moody Ct        | Water, Sheriff |
+| Point 7       | Bert Raphael   | KK6CNB | Moody Rd at Chaparral Way   | Sheriff |
+| Point 10      | Bill Lattin    | KK6PCA | Byrne Park Lane             | Water |
+| Point 11      | Andy Kirk      | WB6CLS | SW Corner of Byrne Preserve | Water, need J-Pole |
+| Point 12      | Ray Egan       | W6FQY  | Near CERT Trailer           | Water |
 

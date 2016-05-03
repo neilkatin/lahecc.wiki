@@ -49,7 +49,7 @@ Please sign out before leaving, either verbally over the radio or in person on t
 
 Everyone will have an assigned location.
 Please use this location as your tactical call sign (for example: Point 7).
-Don't forget to add your FCC call sign after 10 minutes.
+Don't forget to add your FCC call sign when necessary.
 
 Please check in with Net Control before leaving the briefing area to confirm your radio works and is programmed properly.
 
@@ -58,6 +58,7 @@ Please check in again when you arrive at your assigned location.
 There will be periodic health and welfare checks (every 15-30 minutes).
 If you haven't heard anything in a while: check your radio to see if you are off-channel,
 or worse: stuck in transmit mode (FT-60 users: did you bring your rubber band?).
+If you can't reach Net Control try the alternate frequencies or send a text to Net Control (see Frequencies section)
 
 For training purposes: its a good idea to try and keep a communications log on a 214 or 311 form.
 Bring a clipboard to make writing easier.

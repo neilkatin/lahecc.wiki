@@ -101,9 +101,9 @@ If you cannot communicate by radio you can text Neil Katin at 650-762-6345.
 | Net Control   | Neil Katin     | AI6FI  | Near CERT trailer           | |
 | Sweep 1       | Kjell Karlsson | KD6BPP | Following trailing runners  | |
 | Sweep 2       | Elise Scher    | KI6PUO | Following trailing runners  | |
-| Point 2       | Ray Egan       | W6FQY  | Page Mill at Central Dr     | |
+| Point 2       | Jerry Tomanek  | AF6HY  | Page Mill at Central Dr     | |
 | Point 5       | Ed Jones       | W7WPO  | Moody Rd at Moody Ct        | Water, Sheriff |
-| Point 7       | Bert Raphael   | KK6CNB | Moody Rd at Chaparral Way   | Sheriff |
+| Point 7       | Bert Raphael   | KK6GNB | Moody Rd at Chaparral Way   | Sheriff |
 | Point 10      | Bill Lattin    | KK6PCA | Byrne Park Lane             | Water |
 | Point 11      | Andy Kirk      | WB6CLS | SW Corner of Byrne Preserve | Water, need J-Pole |
 | Point 12      | Ray Egan       | W6FQY  | Near CERT Trailer           | Water |

@@ -93,7 +93,6 @@ As a third level backup you can try the LAH Simplex frequency.
 
 If you cannot communicate by radio you can text Neil Katin at 650-762-6345.
 
-<div style="page-break-after: always;"></div>
 ## Assignments
 
 | Tactical Call | Name           | Call   | Location                    | Extras at station |
